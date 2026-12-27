@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section>
+        <nav class="navbar">
+            <div class="logo">
+                <h2>ELAN FASHION</h2>
+            </div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li>
+                    <select name="" href="#shop" class="nav-select">
+                        <option value="selected disabled">Shop</option>
+                        <option value="">Women</option>
+                        <option value="">Men</option>
+                        <option value="">Kids</option>
+                    </select>
+                </li>
+                <li><a href="#collection">Collections</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <button>Shop Now</button>
+            </ul>
+        </nav>
+    </section>
+
+    <section class="home-section" id="home">
+        <div class="home">
+            <img src="images/banner.jpeg" alt="">
+            <div class="home-content">
+                <h1>DEFINE YOUR STYLE</h1>
+                <h3>Discover the latest trends.</h3>
+                <button>SHOP NOW</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+        <div class="shop-heading">
+            <h2>Product Categories</h2>
+        </div>
+        <div class="shop-category">
+            <div class="shop-card">
+                <img src="images/women.png" alt="">
+                <span>Women</span>
+            </div>
+            <div class="shop-card">
+                <img src="images/mens.jpg" alt="">
+                <span>Men</span>
+            </div>
+            <div class="shop-card">
+                <img src="images/kids.jpg" alt="">
+                <span>Kids</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="collection-section" id="collection">
+        <h2>New Arrivals</h2>
+        <div class="collections">
+            <div class="collection-card">
+                <img src="images/product1.jpg" alt="">
+                <span>Linen Dress</span>
+            </div>
+            <div class="collection-card">
+                <img src="images/product2.jpg" alt="">
+                <span>HandBags</span>
+            </div>
+            <div class="collection-card">
+                <img src="images/product3.jpg" alt="">
+                <span>Casual Shirt</span>
+            </div>
+            <div class="collection-card">
+                <img src="images/product4.jpg" alt="">
+                <span>Sneakers</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <h1>ABOUT ELAN FASHION</h1>
+        <h3>Redefining Fashion, Inspiring Confidence.</h3>
+        <p>At ÉLAN FASHION, we believe that fashion is more than just clothing – it's a way to express your personality
+            and confidence.
+
+            Our goal is to bring you stylish, comfortable, and high-quality fashion at affordable prices. From timeless
+            classics to the latest trends, we offer something for everyone.
+
+            Discover your style and make every moment fashionable with ÉLAN FASHION.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <section class="contact-card">
+            <h1>Contact Us</h1>
+            <form action="">
+                <div class="input-group">
+                    <label for="name">Full Nmae:</label>
+                    <input type="text" name="name" id="name">
+                </div>
+                <div class="input-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" name="email" id="email">
+                </div>
+                <div class="input-group">
+                    <label for="message">Feedback/Message:</label>
+                    <textarea name="message" id="message" rows="5"></textarea>
+                </div>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </section>
+</body>
+
+</html>

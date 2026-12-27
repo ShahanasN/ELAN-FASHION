@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    width: 100%;
+    height: 60px;
+    padding: 15px;
+    position: fixed;
+    text-align: center;
+    /* justify-content: center; */
+    background-color: white;
+}
+
+.navbar h2 {
+    text-align: start;
+    color: rgb(29, 21, 21);
+    font-style: italic;
+}
+
+.navbar ul {
+    list-style: none;
+    display: inline;
+    padding-left: 600px;
+
+}
+
+.navbar ul li {
+    display: inline-block;
+    padding-left: 20px;
+}
+
+.navbar ul li a,
+.navbar ul li select {
+    text-decoration: none;
+    color: rgb(11, 11, 49);
+    font-size: 20px;
+}
+
+.nav-select {
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.nav-select option {
+    background-color: rgb(230, 171, 171);
+}
+
+.navbar button{
+    padding: 10px;
+    margin-left: 50px;
+    background-color: rgb(200, 19, 19);
+    font-weight: bold;
+    border-radius: 5px;
+    color: wheat;
+}
+
+.navbar button:hover{
+    background-color: rgb(67, 15, 15);
+}
+
+.home-section {
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.home img {
+    display: flex;
+    width: 100%;
+    height: auto;
+}
+
+.home-content {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    padding-bottom: 600px;
+    padding-left: 800px;
+}
+
+.home-content h1 {
+    font-size: 60px;
+    color: darkblack;
+    font-family: Arial;
+    margin-bottom: 10px;
+}
+
+.home-content h3 {
+    font-size: 40px;
+    font-family: Arial;
+    margin-bottom: 25px;
+}
+
+.home-content button {
+    font-size: 15px;
+    font-weight: bold;
+    color: black;
+    padding: 15px;
+    background-color: orangered;
+    border-radius: 5px;
+    margin-left: 200px;
+}
+
+.home-content button:hover {
+    background-color: rgb(97, 27, 2);
+}
+
+.shop-heading h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.shop-category {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.shop-card {
+    margin: 10px;
+}
+
+.shop-card img {
+    margin-top: 10px;
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.shop-card span {
+    padding-left: 200px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.collection-section {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.collection-section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.collections {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 10px;
+}
+
+.collection-card img {
+    width: 80%;
+    height: 500px;
+    border-radius: 10px;
+}
+
+.collection-card span {
+    padding-left: 200px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.about-section {
+    width: 100%;
+    background-color: lightcyan;
+    margin: 20px;
+    padding: 60px;
+}
+
+.about-section h1 {
+    font-size: 60px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.about-section h3 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.about-section p {
+    font-size: 20px;
+    text-align: center;
+
+}
+
+.contact-section {
+    background-color: rgb(114, 79, 90);
+    padding: 50px;
+}
+
+.contact-card {
+    width: 100%;
+    max-width: 600px;
+    background-color: white;
+    margin-left: 400px;
+    height: auto;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.contact-card h1 {
+    text-align: center;
+    font-size: 60px;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 10px;
+}
+
+.input-group label {
+    font-size: 20px;
+}
+
+.input-group input,
+.input-group textarea{
+    width: 100%;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgb(0, 0, 15);
+}
+
+.input-group input:focus,
+.input-group textarea:focus{
+    background-color: lightgray;
+}
+
+.contact-card button{
+    margin-left: 200px;
+    padding: 15px;
+    background-color: rgb(3, 78, 3);
+    border-radius: 10px;
+}
+
+.contact-card button:hover{
+    background-color: rgb(5, 46, 5);
+}
+
+@media (max-width:765px) {
+    .home-section {
+        display: flex;
+    }
+
+    .home-content {
+        padding-bottom: 200px;
+        padding-left: 400px;
+    }
+
+    .home-content h1 {
+        font-size: 30px;
+    }
+
+    .home-content h3 {
+        font-size: 10px;
+        margin-bottom: 12px;
+    }
+
+    .home-content button {
+        font-size: 10px;
+        font-weight: bold;
+        color: black;
+        padding: 10px;
+        border-radius: 2px;
+        margin-left: 100px;
+    }
+
+}
